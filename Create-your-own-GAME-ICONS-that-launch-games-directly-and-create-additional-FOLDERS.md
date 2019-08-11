@@ -33,18 +33,14 @@ Name it (in my example given):
 1. Add a folder to launcher/Menu/GameShell/20_Retro Games/ (example SNES with snes9x2010 core)
 2. In that folder create a file called action.configb (I use `sudo nano action.config` via SSH)
 3. In that file it should contain: (this is an SNES example)
-
-`ROM=/home/cpi/games/SNES`
-
-`ROM_SO=/home/cpi/apps/emulators/snes9x2010_libretro.so`
-
-`EXT=sfc,smc,zip`
-
-`LAUNCHER=retroarch -L`
-
-`TITLE=SNES`
-
-`SO_URL=http://buildbot.libretro.com/nightly/linux/armhf/latest/snes9x2010_libretro.so.zip`
+```
+ROM=/home/cpi/games/SNES
+ROM_SO=/home/cpi/apps/emulators/snes9x2010_libretro.so
+EXT=sfc,smc,zip
+LAUNCHER=retroarch -L
+TITLE=SNES
+SO_URL=http://buildbot.libretro.com/nightly/linux/armhf/latest/snes9x2010_libretro.so.zip
+```
 
 Then place your thumbnail in launcher/skin/default/Menu/GameShell/20_Retro Games/ (example SNES.png)
 
